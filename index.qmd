@@ -2,7 +2,16 @@
 title: "Welcome to Lab5"
 ---
 
-This is a Quarto website.
-This website is to show proof of completion in completing Lab5
+Hi guys Nick Lester.
+
+This website is to show proof of completion in completing Lab5 and show my world.
+  
+  BIO: AMG
+
+  Hobbies:CODING
+
+  Career: Professional D1 GYMNASTICS
+
+![A photo from my Lab 5 project](Lab5(1).jpg)
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
