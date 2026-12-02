@@ -1,0 +1,8 @@
+---
+title: "Welcome to Lab5"
+---
+
+This is a Quarto website.
+This website is to show proof of completion in completing Lab5
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
